@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codename Writers Next Door</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Codename Writers Next Door</h1>
+    <div class="controls">
+      <input type="text" id="fileName" placeholder="File name">
+      <button onclick="saveFile()">Save</button>
+      <button onclick="createNewFile()">New</button>
+      <button onclick="toggleFullScreen()">Fullscreen</button>
+    </div>
+    <textarea id="editor" placeholder="Enter your mission report..."></textarea>
+    <div class="file-list">
+      <h2>Saved Files</h2>
+      <ul id="fileList"></ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

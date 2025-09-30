@@ -1,0 +1,10 @@
+{
+  "name": "codename-writers-next-door",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "serve -p 8000"
+  },
+  "dependencies": {
+    "@vercel/kv": "^1.0.0"
+  }
+}
